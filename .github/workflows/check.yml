@@ -1,0 +1,42 @@
+name: Verify research kit
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: npm ci
+      - run: npm test
+      - name: Render presentation previews
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends libreoffice-impress fonts-noto-cjk poppler-utils
+          npm run example
+          libreoffice --headless --convert-to pdf --outdir output output/presentation.pptx
+          pdftoppm -scale-to 1280 -png output/presentation.pdf output/slide
+          test "$(find output -name 'slide-*.png' | wc -l)" -eq 3
+      - uses: actions/upload-artifact@v4
+        with:
+          name: annual-report-preview
+          path: output/slide-*.png
+      - name: Stage release attachments
+        run: |
+          npm run release:assets
+          release_version=$(node -p 'require("./package.json").version')
+          printf 'release_version=%s\n' "$release_version" >> "$GITHUB_ENV"
+          cd "output/release/v$release_version"
+          sha256sum -c SHA256SUMS.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tianji-v${{ env.release_version }}
+          path: output/release/v${{ env.release_version }}/*
+          if-no-files-found: error

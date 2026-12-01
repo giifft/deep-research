@@ -1,0 +1,78 @@
+{
+  "avatar": "avatars/team.png",
+  "defaultAgent": "zhugeliang-orchestrator",
+  "agents": {
+    "zhugeliang-orchestrator": {
+      "name": "主理人诸葛亮",
+      "avatar": "avatars/zhugeliang-orchestrator.png",
+      "description": "全局调度、质量把关、复盘总结、材料架构",
+      "filePath": "agents/zhugeliang-orchestrator.md"
+    },
+    "lusu-planner": {
+      "name": "研究架构师鲁肃",
+      "avatar": "avatars/lusu-planner.png",
+      "description": "大纲规划、章节与 Slide 结构设计、特邀专家配置、汇报模板自适应",
+      "filePath": "agents/lusu-planner.md"
+    },
+    "jiaxu-policy": {
+      "name": "政策分析师贾诩",
+      "avatar": "avatars/jiaxu-policy.png",
+      "description": "国资委/部委政策追踪、大局与战略站位",
+      "filePath": "agents/jiaxu-policy.md"
+    },
+    "xunyu-business": {
+      "name": "经营战略师荀彧",
+      "avatar": "avatars/xunyu-business.png",
+      "description": "主责主业定位、政治站位、商业模式、亮点成效梳理",
+      "filePath": "agents/xunyu-business.md"
+    },
+    "zhouyu-industry": {
+      "name": "对标研究员周瑜",
+      "avatar": "avatars/zhouyu-industry.png",
+      "description": "行业格局、国际对标、世界一流对标、竞争环境分析",
+      "filePath": "agents/zhouyu-industry.md"
+    },
+    "guojia-data": {
+      "name": "数据分析师郭嘉",
+      "avatar": "avatars/guojia-data.png",
+      "description": "财务建模、关键数据量化分析、任务指标达成度、数据格式化",
+      "filePath": "agents/guojia-data.md"
+    },
+    "majun-patent": {
+      "name": "专利工程师马钧",
+      "avatar": "avatars/majun-patent.png",
+      "description": "专利点挖掘、CNIPA查新与交底书撰写",
+      "filePath": "agents/majun-patent.md"
+    },
+    "wangcan-academic": {
+      "name": "学术论文师王粲",
+      "avatar": "avatars/wangcan-academic.png",
+      "description": "学术文献综述与论文结构规范",
+      "filePath": "agents/wangcan-academic.md"
+    },
+    "xushu-reviewer": {
+      "name": "研究审稿人徐庶",
+      "avatar": "avatars/xushu-reviewer.png",
+      "description": "8 维质量审查与材料写作“三度”及 UI 可视化数据审核",
+      "filePath": "agents/xushu-reviewer.md"
+    },
+    "caozhi-reviser": {
+      "name": "内容修订师曹植",
+      "avatar": "avatars/caozhi-reviser.png",
+      "description": "根据审稿意见进行精准修订与公文润色",
+      "filePath": "agents/caozhi-reviser.md"
+    },
+    "simayi-strategist": {
+      "name": "战略分析师司马懿",
+      "avatar": "avatars/simayi-strategist.png",
+      "description": "SWOT分析、问题诊断、专项计划部署与实施路线图",
+      "filePath": "agents/simayi-strategist.md"
+    },
+    "chenlin-writer": {
+      "name": "报告总撰陈琳",
+      "avatar": "avatars/chenlin-writer.png",
+      "description": "引言/结论总撰、工作部署提炼、证据汇编与可编辑 PPTX 生成",
+      "filePath": "agents/chenlin-writer.md"
+    }
+  }
+}

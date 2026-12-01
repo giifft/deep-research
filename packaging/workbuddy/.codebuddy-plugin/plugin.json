@@ -1,0 +1,75 @@
+{
+  "name": "tianji-my-expert",
+  "displayName": {
+    "zh": "天机妙策局",
+    "en": "Tianji Research Team"
+  },
+  "description": "天机妙策局自进化 AI 深度研究与多维汇报（含可编辑 PPTX）专家面板，包含 12 位三国谋士与动态特邀专家，支持 6 阶段自进化工作流。",
+  "publisher": "Tianji",
+  "engines": {
+    "workbuddy": "^1.0.0"
+  },
+  "categories": [
+    "AI Assistants",
+    "Research"
+  ],
+  "main": "",
+  "activationEvents": [],
+  "contributes": {
+    "expert": {
+      "id": "tianji-my-expert",
+      "name": "天机妙策局",
+      "avatar": "avatars/team.png",
+      "description": "天机妙策局自进化 AI 深度研究团队。懂政治、懂经济、懂站位，通过闭环复盘与动态专家配置不断自我完善，支持高频公文及 PPT 演示一键生成。",
+      "settings": "settings.json",
+      "instruction": "README.md"
+    }
+  },
+  "expertType": "team",
+  "plugin": "tianji-my-expert",
+  "avatar": "avatars/team.png",
+  "author": {
+    "name": "giifft"
+  },
+  "categoryId": "04-DataAI",
+  "profession": {
+    "zh": "天机妙策局",
+    "en": "Tianji Research Team"
+  },
+  "displayDescription": {
+    "zh": "十二位研究角色协作核验政策、产业和财务证据，生成可追溯的研究报告及可编辑的演示文稿。",
+    "en": "Evidence-linked research briefs and editable PowerPoint decks."
+  },
+  "defaultInitPrompt": {
+    "zh": "请用公开年报核验收入与归母净利润的同比变化。",
+    "en": "Use a public annual report to verify changes in revenue and earnings."
+  },
+  "tags": [
+    {
+      "zh": "深度研究",
+      "en": "Deep Research"
+    },
+    {
+      "zh": "证据核验",
+      "en": "Evidence Review"
+    },
+    {
+      "zh": "汇报写作",
+      "en": "Briefing"
+    }
+  ],
+  "quickPrompts": [
+    {
+      "zh": "请用公开年报核验收入与归母净利润的同比变化。",
+      "en": "Use a public annual report to verify changes in revenue and earnings."
+    },
+    {
+      "zh": "按原文和有效状态核对这份政策简报。",
+      "en": "Review this policy brief against its primary sources."
+    },
+    {
+      "zh": "把已核验的研究结论整理为一页汇报。",
+      "en": "Create a one-page briefing from verified findings."
+    }
+  ]
+}

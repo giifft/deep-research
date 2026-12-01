@@ -1,0 +1,47 @@
+{
+  "entity": "中国移动有限公司",
+  "scope": "上市公司合并口径，2023、2024 两个完整会计年度",
+  "verifiedOn": "2026-11-30",
+  "sources": {
+    "annual": {
+      "title": "中国移动有限公司 2024 年年度报告",
+      "access": "已取得全文并核对原表",
+      "url": "https://static.cninfo.com.cn/finalpage/2025-03-21/1222856315.PDF#page=8",
+      "printedPage": 7, "pdfPage": 8,
+      "table": "近三年主要会计数据和财务指标 / 主要会计数据",
+      "sha256": "9320df7bbb9de076b0fcf8ac9286457792d048f957c9ed908b31a7d9b39e7c5a"
+    },
+    "summary": {
+      "title": "中国移动有限公司 2024 年年度报告摘要",
+      "access": "已取得摘要并核对同一披露人的相同表格",
+      "url": "https://static.cninfo.com.cn/finalpage/2025-03-21/1222856328.PDF#page=7",
+      "printedPage": 6, "pdfPage": 7,
+      "table": "近三年主要会计数据和财务指标 / 主要会计数据",
+      "sha256": "b2b9b9c3f440f81bd0bc97861bd13a0a9aaadfe030493ea03feaed1f5c1299c1"
+    }
+  },
+  "metrics": [
+    {
+      "id": "E01", "line": "营业收入", "label": "营业收入",
+      "source": "annual", "crossCheck": "summary", "status": "已核验",
+      "sourceCheck": "已核原表", "calculationCheck": "按两年原值已复算",
+      "originalUnit": "人民币百万元", "values": { "2023": 1009309, "2024": 1040759 },
+      "reportedGrowth": "3.1%"
+    },
+    {
+      "id": "E02", "line": "归属于母公司股东的净利润", "label": "归母净利润",
+      "source": "annual", "crossCheck": "summary", "status": "已核验",
+      "sourceCheck": "已核原表", "calculationCheck": "按两年原值已复算",
+      "originalUnit": "人民币百万元", "values": { "2023": 131766, "2024": 138373 },
+      "reportedGrowth": "5.0%"
+    }
+  ],
+  "calculations": {
+    "amount": "原表百万元 ÷ 100 = 亿元",
+    "growth": "2024 年原值 ÷ 2023 年原值 − 1，以百分数显示",
+    "growthGap": "（归母净利润同比 − 营业收入同比）× 100，单位为百分点，使用未舍入的同比计算"
+  },
+  "openQuestions": [
+    { "id": "Q01", "status": "待核验", "question": "各项经营因素对利润增速高于收入增速的贡献有多大？", "needed": "与合并利润表勾稽的分项变动及归因拆解", "use": "仅列入后续研究问题" }
+  ]
+}
